@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
-import WeighingCalculator from './components/WeighingCalculator';
-import SimpleCalculator from './components/SimpleCalculator';
-import FallingStars from './components/FallingStars';
+import WeighingCalculator from './components/WeighingCalculator.tsx';
+import SimpleCalculator from './components/SimpleCalculator.tsx';
+import FallingStars from './components/FallingStars.tsx';
 
 // The BeforeInstallPromptEvent is not in the default TS DOM library.
 interface BeforeInstallPromptEvent extends Event {
